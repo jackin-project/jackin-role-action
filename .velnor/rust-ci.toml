@@ -1,0 +1,10 @@
+default_branch = "main"
+runner = "ubuntu-26.04"
+hosted = true
+
+[[lint]]
+kind = "jactionlint"
+config = ".github/jactionlint.yaml"
+
+[[lint]]
+kind = "generated-check"
