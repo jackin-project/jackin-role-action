@@ -5,3 +5,6 @@ hosted = true
 [[lint]]
 kind = "jactionlint"
 config = ".github/jactionlint.yaml"
+
+[[lint]]
+kind = "generated-check"
